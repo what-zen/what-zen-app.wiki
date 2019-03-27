@@ -44,3 +44,8 @@ Setup Maintainability
 Setup Testing environment
 Setup Database
 ...
+
+This was the tutorial followed to create the navbar and user authentication.](https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial/)
+
+"Fortunately, the React Router node package offers a higher-order component to make the router properties accessible in the props of a component. Any component that goes in the withRouter() higher-order component gains access to all the properties of the router, so when passing the enhanced SignUpFormBase component to the withRouter() higher-order component, it has access to the props of the router. The relevant property from the router props is the history object, because it allows us to redirect a user to another page by pushing a route to it."
+
