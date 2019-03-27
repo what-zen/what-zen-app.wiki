@@ -16,6 +16,11 @@
 - Meeting deadlines and planning ahead
 - Working in a team
 
+## Dan's goals:
+- Learn new technologies(MERN), excited about finally learning React
+- Improving team communication skills (and agile processes) 
+- Delivering an awesome app 
+
 ## Diptis's goals:
 ### Technologies
 * JavaScript ES6, Node, React, MongoDB
